@@ -138,7 +138,7 @@ Fase de transição entre infância e adolescência. Algumas dicas são prolonga
 - **Colesterol:** cada 4 a 6 anos, anual se há doença cardiovascular ou diabetes.
 - **Peso e cintura:** indicadores de risco cardiovascular. Cintura ≥94 cm (homem) ou ≥80 cm (mulher) — atenção.
 - **Vacina da zona (herpes zoster):** considerar a partir dos 50 anos. Ver C.4.
-- **Vacina pneumocócica:** ver C.5. Conversa com Dr. <slot D.1_nome>. Em Portugal, esquema actual usa PCV13 (conjugada) seguida de PPV23 (polissacárida 23-valente); GRESP recomenda estratégia universal com PCV20 (mais serotipos), mas a norma DGS oficial mantém o esquema PCV13+PPV23 para 65+ e grupos de risco a partir dos 18 anos.
+- **Vacina pneumocócica:** ver C.5. Conversa com Dr. <slot D.1_nome>. A Norma DGS 013/2024 indica PCV20 seguida de PPV23 para os grupos de risco a partir dos 18 anos, e só PPV23 para quem tem 65 ou mais anos sem doença de risco. O GRESP recomenda uma estratégia universal com PCV20.
 - **Menopausa nas mulheres** — falar com o Dr. <slot D.1_nome> se sintomas incomodam (afrontamentos, insónia, secura vaginal, alterações do humor). Considerar avaliação de osteoporose.
 - **Exercício:** aeróbio e de força, combinados. **150 min/semana** aeróbio + **2x/semana** força.
 - **Sono:** se ressona muito, acorda cansado ou faz pausas respiratórias durante o sono — avaliar apneia obstrutiva.
@@ -148,8 +148,8 @@ Fase de transição entre infância e adolescência. Algumas dicas são prolonga
 
 **Vacinação:**
 - **Vacina da gripe** todos os anos (campanha sazonal — ver C.1).
-- **Vacina da COVID** todos os anos (ver C.2).
-- **Vacina da pneumonia** — falar com o Dr. <slot D.1_nome>. PPV23 gratuita ≥65 anos; PCV13 gratuita para grupos de risco (ver C.5).
+- **Vacina da COVID** todos os anos a partir dos setenta anos. Antes disso, a pedido ou se houver doença de risco (ver C.2).
+- **Vacina da pneumonia** — falar com o Dr. <slot D.1_nome>. A partir dos 65 anos é recomendada, mas não é gratuita só pela idade. É gratuita para certas doenças (ver C.5).
 - **Vacina da zona** — considerar (ver C.4).
 - **Vacina do VSR** — considerar para adultos ≥60 anos com factores de risco (ver C.3).
 - **Tétano** cada dez anos.
@@ -196,7 +196,7 @@ Vale a pena pedir esta avaliação ao Dr. <slot D.1_nome> uma vez por ano.
   - Medicação que causa tonturas ou hipotensão.
   - Em ambiente madeirense, **escadas de poio, levadas, lagaceiras** (ver F.5).
 - **Revisão anual da medicação** com o Dr. <slot D.1_nome> (deprescrição — remover o que já não serve, identificar interacções, ajustar doses).
-- **Vacina da gripe de dose elevada** (a partir dos oitenta e cinco anos, gratuita).
+- **Vacina da gripe de dose elevada** (gratuita a partir dos oitenta e cinco anos, ou dos sessenta para quem vive num lar ou está em cuidados continuados).
 - **Audição:** se a pessoa grita sem perceber, ou se isola da conversa, avaliar. Surdez não-corrigida acelera declínio cognitivo.
 - **Visão:** catarata é operável. Glaucoma e degenerescência macular merecem seguimento oftalmológico.
 - **Memória:** lapsos podem ser normais; mudanças marcadas (esquecer nomes próximos, perder-se em locais familiares, repetir histórias) merecem avaliação.

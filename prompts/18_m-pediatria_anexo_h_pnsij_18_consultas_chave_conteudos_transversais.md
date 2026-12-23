@@ -138,7 +138,7 @@ Uma vacina que junta seis doenças (difteria, tétano, tosse convulsa, poliomiel
 - Convergência ocular (já não há estrabismo constante).
 
 **Vacinas aos 4 meses (PNV):**
-Reforço da vacina das seis doenças. Reforço da meningite B.
+Reforço de cinco das seis doenças (todas menos a hepatite B). Reforço da vacina da pneumonia. Reforço da meningite B.
 
 **Cuidados antecipatórios:**
 - Continuar aleitamento materno em exclusivo, se possível. Se leite adaptado, manter até aos doze meses.
@@ -299,7 +299,7 @@ Não há vacinas do PNV obrigatórias a esta idade. Existe a vacina da varicela 
 - **Rastreio do autismo (M-CHAT)** — o médico faz perguntas aos pais para despistar sinais precoces do espectro do autismo.
 
 **Vacinas aos 18 meses (PNV):**
-Reforço da vacina que cobre cinco doenças ao mesmo tempo: difteria, tétano, tosse convulsa, poliomielite e Haemophilus influenzae b. Reforço da meningite B.
+Reforço da vacina que cobre cinco doenças ao mesmo tempo: difteria, tétano, tosse convulsa, poliomielite e Haemophilus influenzae b.
 
 **Cuidados antecipatórios:**
 - **Controlo dos esfíncteres** (largar a fralda) — a criança ainda não está preparada em geral; não forçar. A maioria fica pronta entre os dois e os três anos.
@@ -335,7 +335,7 @@ Reforço da vacina que cobre cinco doenças ao mesmo tempo: difteria, tétano, t
 - Brinca ao lado de outras crianças (brincadeira paralela).
 
 **Vacinas aos 2 anos:**
-Não há vacinas do PNV nesta idade. A vacina da gripe é recomendada anualmente para algumas crianças (ver Anexo C.1).
+Não há vacinas do PNV nesta idade. A vacina da gripe é gratuita todos os anos, na campanha sazonal (ver Anexo C.1).
 
 **Cuidados antecipatórios:**
 - **Largar a fralda durante o dia** — a maioria das crianças está preparada entre os dois e os três anos. Sinais: pede para ir à casa de banho, fica seca por períodos longos, incomoda-se com a fralda suja.
@@ -370,7 +370,7 @@ Não há vacinas do PNV nesta idade. A vacina da gripe é recomendada anualmente
 - Começa a brincar com outras crianças (partilha, espera pela sua vez — ainda difícil).
 
 **Vacinas aos 3 anos:**
-Nenhuma vacina do PNV nesta idade. Vacina da gripe anual para crianças de risco ou por opção familiar.
+Nenhuma vacina do PNV nesta idade. A vacina da gripe é gratuita todos os anos, na campanha sazonal (ver Anexo C.1).
 
 **Cuidados antecipatórios:**
 - **Fralda da noite** — muitas crianças ainda fazem xixi à noite; isto é normal até aos cinco ou seis anos.
@@ -408,7 +408,7 @@ Nenhuma vacina do PNV nesta idade. Vacina da gripe anual para crianças de risco
 - Brinca ao "faz de conta" em grupo com regras.
 
 **Vacinas aos 4 anos:**
-Nenhuma do PNV. Vacina da gripe anual (ver Anexo C.1).
+Nenhuma do PNV. A vacina da gripe é gratuita todos os anos, na campanha sazonal (ver Anexo C.1).
 
 **Cuidados antecipatórios:**
 - Preparar a entrada na escola.
@@ -560,7 +560,7 @@ Consulta importante — prepara a entrada na puberdade.
 - Socialização.
 
 **Vacinas aos 10 anos (PNV):**
-Reforço da vacina contra o tétano, difteria e tosse convulsa. **Vacina contra o Papilomavírus humano (HPV)** — nas raparigas E nos rapazes desde 2020 (ver Anexo B).
+Reforço da vacina contra o tétano e a difteria. **Vacina contra o Papilomavírus humano (HPV)** — nas raparigas E nos rapazes desde 2020 (ver Anexo B).
 
 **Cuidados antecipatórios:**
 - **Cheque-dentista aos 10 anos** (PNPSO — ver H.21).

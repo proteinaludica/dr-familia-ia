@@ -161,11 +161,11 @@ Se nada a reportar: *"Sem intercorrências no período."*
 ```
 | Data       | Vacina                   | Local de administração |
 |------------|--------------------------|------------------------|
-| dd/mm/aaaa | Gripe sazonal 2025/26    | Farmácia / CS          |
+| dd/mm/aaaa | Gripe sazonal 2026/27    | Farmácia / CS          |
 ```
 
 **Vacinas pendentes** (segundo Anexos B, C — e H se pediátrico):
-- [Lista — ex.: *"Reforço Td (próximo aos 65 anos, 2028)"; "Pneumo20 — sem registo, indicado em DRC IIIb (Anexo C.5 — grupo gratuito)"*]
+- [Lista — ex.: *"Reforço Td (próximo aos 65 anos, 2028)"; "Pneumo20 — sem registo, recomendada em DRC IIIb, não gratuita (Anexo C.5)"*]
 
 **Rastreios realizados:**
 

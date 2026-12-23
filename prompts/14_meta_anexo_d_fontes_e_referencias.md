@@ -18,11 +18,14 @@ Organizado por categoria para consulta rápida. Cada secção corresponde ao âm
 - **Despacho n.º 2794/2026, de 4 de Março** (DR, 2.ª série, n.º 44/2026) — adopta o Livro Azul como referencial técnico nacional do PNV.
 - **DGS — Norma 005/2025** — substituição MenC por MenACWY.
 - **DGS — Norma 013/2024** — estratégia pneumocócica (em vigor desde 01/01/2025).
-- **DGS — Normas 009/2025 e 010/2025** — campanha sazonal gripe/COVID 2025/2026.
-- **DGS — Norma 10/04/2026** — alargamento da vacinação HPV até aos 26 anos.
+- **DGS — Norma 006/2026** (17/09/2026, actualizada a 23/09/2026) — campanha sazonal da gripe 2026/2027.
+- **DGS — Norma 007/2026** (17/09/2026) — vacinação contra a COVID-19 e campanha sazonal 2026/2027.
+- **DGS — Norma 002/2026** (08/04/2026) — alargamento da vacinação HPV até aos 26 anos.
 - **Portaria n.º 48/2025/1** — comparticipação das vacinas pneumocócicas (PPV23).
 - **SPMI/NEG — Vaccination of Older Adults in Portugal** (2026). Sociedade Portuguesa de Medicina Interna.
 - **GRESP — Recomendações vacinação antipneumocócica do adulto** (2022, com actualizações). Recomenda estratégia universal PCV20. https://apmgf.pt/grupos-de-estudos/gresp/
+- **APMGF — Guia Prático de Vacinação no Adulto** (2026). Base das secções C.3 (VSR) e C.4 (zona). https://gresp.pt/wp-content/uploads/2026/04/guia-pratico-vacinacao-adulto_apmgf_pt.pdf
+- **INFARMED — Comparticipação da vacina Arexvy (VSR) a partir dos 60 anos** (08/10/2026). https://www.infarmed.pt/web/infarmed/noticias/-/journal_content/56/15786/13666758
 - **SPP/SIP — Recomendações sobre vacinas extra-PNV** (Sociedade Portuguesa de Pediatria / Sociedade de Infecciologia Pediátrica).
 
 ---
