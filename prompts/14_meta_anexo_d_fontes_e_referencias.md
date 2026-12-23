@@ -24,6 +24,8 @@ Organizado por categoria para consulta rápida. Cada secção corresponde ao âm
 - **Portaria n.º 48/2025/1** — comparticipação das vacinas pneumocócicas (PPV23).
 - **SPMI/NEG — Vaccination of Older Adults in Portugal** (2026). Sociedade Portuguesa de Medicina Interna.
 - **GRESP — Recomendações vacinação antipneumocócica do adulto** (2022, com actualizações). Recomenda estratégia universal PCV20. https://apmgf.pt/grupos-de-estudos/gresp/
+- **APMGF — Guia Prático de Vacinação no Adulto** (2026). Base das secções C.3 (VSR) e C.4 (zona). https://gresp.pt/wp-content/uploads/2026/04/guia-pratico-vacinacao-adulto_apmgf_pt.pdf
+- **INFARMED — Comparticipação da vacina Arexvy (VSR) a partir dos 60 anos** (08/10/2026). https://www.infarmed.pt/web/infarmed/noticias/-/journal_content/56/15786/13666758
 - **SPP/SIP — Recomendações sobre vacinas extra-PNV** (Sociedade Portuguesa de Pediatria / Sociedade de Infecciologia Pediátrica).
 
 ---

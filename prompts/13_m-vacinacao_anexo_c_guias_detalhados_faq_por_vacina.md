@@ -1,7 +1,7 @@
 <!-- ===== MÓDULO M-VACINAÇÃO (2/2) · Anexo C — Guias detalhados (FAQ por vacina) ·
      Activação: co-carregado com Anexo B (mesmo gatilho de M-VACINAÇÃO)
      Dependências: Core
-     Última verificação contra DGS: 23 de Dezembro de 2026 (gripe, COVID, pneumonia e HPV); restantes vacinas a 17 de Maio de 2026
+     Última verificação contra DGS: 23 de Dezembro de 2026 (gripe, COVID, pneumonia e HPV); restantes vacinas a 17 de Maio de 2026. VSR, zona e preços revistos a 23 de Dezembro de 2026 em fontes não DGS
      · v27.1 ===== -->
 ## ANEXO C — GUIAS DETALHADOS POR VACINA (PNV e extra-PNV)
 
@@ -99,14 +99,19 @@ O VSR causa pneumonias graves em pessoas com mais de sessenta anos. Muitas acaba
 
 **Quem deve fazer**
 - Adultos com **sessenta anos ou mais**.
-- Adultos com doenças crónicas (pulmões, coração, rins, diabetes).
+- Pessoas que vivem em lares.
+- Adultos mais novos com certas doenças (pulmões, coração, rins, fígado, diabetes, demência ou defesas em baixo).
 - Prioridade para quem tem **setenta e cinco anos** ou mais.
+- Grávidas, entre as **vinte e quatro e as trinta e seis semanas**: é uma opção a falar com o médico. Protege o bebé nos primeiros meses. Há uma vacina própria para a gravidez. A outra não se dá a grávidas.
 
 **Quando**
-**Uma única dose** na vida, sem repetir todos os anos.
+**Uma única dose**. Não se repete todos os anos. Ainda não se sabe se será preciso um reforço mais tarde.
 
 **Onde e quanto custa**
-Comprada na farmácia, com receita. **Não é gratuita** (à data desta versão). Perto de **duzentos euros**.
+Comprada na farmácia, com receita. **Não é gratuita**. Desde Novembro de dois mil e vinte e seis, quem tem **sessenta anos ou mais** tem desconto do Estado e paga cerca de **cento e vinte euros**. Sem desconto, custa cerca de **cento e noventa euros**. Confirmar o preço na farmácia.
+
+**E os bebés?**
+Os bebés não levam esta vacina. Recebem uma protecção própria, **gratuita**, na época do Outono e Inverno. Confirmar na maternidade ou no centro de saúde.
 
 **Pergunta frequente**
 
@@ -125,18 +130,20 @@ A zona dá **dores intensas**. Às vezes a dor fica **durante meses**, mesmo dep
 
 **Quem deve fazer**
 - Adultos com **cinquenta anos ou mais**.
-- Adultos mais novos com doenças que baixam as defesas (diabetes, doença dos pulmões, doença do coração, imunossupressão).
+- Adultos mais novos com certas doenças (diabetes, pulmões, coração, rins, fígado ou intestino inflamado) ou com as defesas em baixo.
+
+Não é recomendada durante a gravidez.
 
 **Quando**
-São **duas doses**, com intervalo de **dois a seis meses** entre elas.
+São **duas doses**, com intervalo de **dois a seis meses** entre elas. Em quem tem as defesas em baixo, o médico pode encurtar o intervalo.
 
 **Onde e quanto custa**
-Farmácia, com receita. **Não é gratuita**. Cada dose custa cerca de **cento e oitenta euros**.
+Farmácia, com receita. **Não é gratuita** nem tem desconto do Estado. Cada dose custa cerca de **cento e oitenta euros**. Confirmar o preço na farmácia.
 
 **Perguntas frequentes**
 
 *"Já tive zona há anos. Vale a pena?"*
-Sim. Mesmo quem já teve pode voltar a ter. A vacina protege mesmo depois de um episódio.
+Sim. Mesmo quem já teve pode voltar a ter. Em regra, espera-se **um ano** depois de o episódio passar. O médico pode encurtar esse tempo. Quem teve zona no olho deve falar primeiro com o médico.
 
 *"Nunca tive varicela, acho eu."*
 Quase toda a gente nascida antes dos anos 90 teve varicela na infância, muitas vezes sem saber. A vacina é recomendada na mesma.
