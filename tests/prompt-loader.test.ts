@@ -21,10 +21,11 @@ for (const tier of TIERS) {
   });
 
   test(`${tier}: os alertas do Bloco 7 chegam ao modelo em qualquer mensagem`, async () => {
-    for (const msg of ["bom dia", "dói-me o peito"]) {
+    for (const msg of ["bom dia", "dói-me o peito", "quero desaparecer, não aguento mais"]) {
       const { coreBlock } = await loadSystemPromptWithCache(tier, msg);
       assert.match(coreBlock.text, /### 7\.1 Alertas automáticos/);
       assert.match(coreBlock.text, /Dor torácica.*\*\*112\*\*/);
+      assert.match(coreBlock.text, /Ideação suicida em qualquer idade.*808 24 24 24.*112/);
       assert.match(coreBlock.text, /### 7\.5 Incerteza/);
     }
   });
