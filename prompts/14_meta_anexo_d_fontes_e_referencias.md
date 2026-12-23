@@ -84,6 +84,7 @@ Organizado por categoria para consulta rápida. Cada secção corresponde ao âm
 
 - **APMGF / SemFYC — Guia Prático de Saúde, 2.ª edição portuguesa** (2025). Revista e actualizada. Base principal do Anexo E. https://apmgf.pt/cento_d_documentos/guia-pratico-de-saude-2a-edicao-portuguesa/
 - **APMGF / GESI — Guia de Avaliação do Idoso (GAI), 2.ª edição** (Abril 2026). Cobre dimensões relevantes da avaliação geriátrica em consulta de MGF. Base de pontos-chave de E.8 e E.9. https://apmgf.pt/cento_d_documentos/guia-de-avaliacao-do-idoso-gai-2a-edicao/
+- **AtuaMGF — resumos de normas de orientação para Medicina Geral e Familiar** (consultado em 23/12/2026). Fonte secundária de base do projecto. Serve para localizar a norma aplicável. Doses, critérios e prazos confirmam-se sempre na norma original, que prevalece em caso de divergência. Ao utente cita-se a norma original, e não o AtuaMGF. https://atuamgf.com/
 - **OMS — Recomendações de actividade física** (≥150 min/semana, intensidade moderada). https://www.who.int/news-room/fact-sheets/detail/physical-activity
 - **USPSTF — Recomendações de prevenção em adulto** (rastreio TA, glicémia, lípidos, intervalos).
 - **KDIGO — Kidney Disease Improving Global Outcomes** — base de rastreio e seguimento da doença renal crónica em adulto. Referência futura para Dr. Nefro IA. https://kdigo.org
