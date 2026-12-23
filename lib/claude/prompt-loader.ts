@@ -123,8 +123,9 @@ export interface EligibleModules {
 
 /**
  * Returns the eligible universe for a tier: the always-loaded fixed core, and
- * the keyword-matchable conditional sections. Fixed set is unchanged from V1
- * (preâmbulo + CORE 2..6 + M-DICAS), preserving the stable cached prefix.
+ * the keyword-matchable conditional sections. Fixed set is the preâmbulo, every
+ * CORE section of the manifest (Blocos 1-5 and 7-9, Anexo A) and M-DICAS. It is
+ * the same for every message, so the cached prefix stays stable.
  */
 export function getEligibleModulesForTier(tier: TierType): EligibleModules {
   const sections = loadManifest();
@@ -135,7 +136,8 @@ export function getEligibleModulesForTier(tier: TierType): EligibleModules {
   if (preambulo) fixed.push(preambulo.filename);
 
   for (const s of sections) {
-    if (s.kind === "CORE" && typeof s.index === "number" && s.index >= 2 && s.index <= 6) {
+    // Every CORE section: includes the sovereign Bloco 7 (emergency alerts).
+    if (s.kind === "CORE") {
       fixed.push(s.filename);
     }
   }
