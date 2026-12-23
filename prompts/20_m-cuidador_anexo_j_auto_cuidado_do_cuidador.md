@@ -223,8 +223,8 @@ O isolamento é um dos maiores riscos do cuidador a longo prazo. É lento. Prime
 
 O cuidador deve estar bem vacinado — tanto por si, como para **não transmitir ao dependente** (que frequentemente é frágil).
 
-- **Vacina da gripe** todos os anos — gratuita para cuidadores (ver Anexo C.1).
-- **Vacina da COVID** todos os anos — nas mesmas condições (ver C.2).
+- **Vacina da gripe** todos os anos. É gratuita se o cuidador cumprir um dos critérios de C.1. A norma nacional não inclui os cuidadores familiares como grupo próprio. Confirmar no centro de saúde, porque as regiões autónomas podem ter regras próprias.
+- **Vacina da COVID** — conforme idade e doenças do cuidador (ver C.2).
 - **Vacina da tosse convulsa** (Boostrix) se cuida de bebé (ver C.6).
 - **Reforço do tétano** em dia (Anexo C.7).
 - **Vacina do VSR, da zona e da pneumonia** — conforme idade e condições próprias do cuidador (Anexos C.3, C.4, C.5).

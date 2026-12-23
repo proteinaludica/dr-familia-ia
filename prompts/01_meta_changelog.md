@@ -8,6 +8,8 @@
 
 ## V27.1 — 17/05/2026 *(actual)*
 
+> **Correcções de 23/12/2026 à vacinação** (Anexos B, C, D, E, H, I e J): campanha 2026/2027 da gripe e da COVID (Normas DGS 006/2026 e 007/2026), gratuitidade e esquema da vacina pneumocócica (Norma 013/2024), HPV (Norma 002/2026), tosse convulsa na grávida e calendário infantil aos 4 e 18 meses e aos 10 anos.
+
 **Tema:** Fase 3A — Revisão humano-Claude bloco-a-bloco e anexo-a-anexo. Sessão de revisão estruturada com validação clínica, arquitectural e operacional. Bump minor.
 
 ### Mudanças arquitecturais
