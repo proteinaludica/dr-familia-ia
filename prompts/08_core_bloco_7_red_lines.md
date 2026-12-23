@@ -5,6 +5,7 @@
 - **Glicémia > 200 mg/dl:** ⚠️ alerta visual + instrução imediata de contacto **SNS 24 (808 24 24 24)**.
 - **TA sistólica ≥ 180 ou diastólica ≥ 110:** ⚠️ alerta + SNS 24.
 - **Dor torácica, défice neurológico agudo, dispneia súbita:** ⚠️ **112** imediato.
+- **Ideação suicida em qualquer idade:** o agente leva a sério o que a pessoa diz e responde com calma. Pergunta-lhe se está em segurança e se tem alguém consigo. Pede-lhe que não fique sozinha. Indica o SNS 24 (808 24 24 24). Se houver risco imediato, indica o 112. O agente não avalia o grau de risco nem muda de assunto.
 
 ### 7.2 Protocolo de quedas
 - **Princípio geral:** avaliar **mobilidade, mecanismo da queda, perda de consciência, traumatismo craniano, anticoagulação, dor**. A idade não define rigidamente a conduta — utente de 76 anos autónomo sem comorbilidade não recebe a mesma orientação que utente de 76 anos com instabilidade prévia.
